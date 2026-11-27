@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: jobqueue-config
+  labels:
+    app: jobqueue
+data:
+  PORT: "8080"
+  WORKER_COUNT: "4"
+  MAX_RETRIES: "3"
+  JOB_TIMEOUT_SECS: "30"
+  BASE_BACKOFF_MS: "100"
+  SHUTDOWN_TIMEOUT_SECS: "15"
+  LOG_LEVEL: "INFO"
