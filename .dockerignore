@@ -1,0 +1,13 @@
+.git
+.github
+.gitignore
+.dockerignore
+k8s
+bin
+dist
+coverage.out
+*.tmp
+*.log
+README.md
+Makefile
+LICENSE
